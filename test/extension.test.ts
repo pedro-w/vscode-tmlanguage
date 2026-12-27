@@ -9,7 +9,7 @@ import * as assert from 'assert'
 // You can import and use all API from the 'vscode' module
 // as well as import your extension to test it
 import { FileConverter } from '../src/fileConverter'
-import * as path from 'path'
+import * as path from 'node:path'
 import { TextDocument, workspace, window, extensions, commands } from 'vscode'
 const formatFilesPath = path.join(__dirname, '..', '..', 'test', 'testfiles')
 
@@ -19,7 +19,7 @@ const yamlTestFile = path.join(formatFilesPath, 'yamltest.YAML-tmLanguage')
 
 // Defines a Mocha test suite to group tests of similar kind together
 suite('File conversion tests', function () {
-  this.timeout(0)
+  this.timeout(2000)
   setup(async function () {
     // Just make sure the extension is loaded before we do anything
     const extension = extensions.getExtension('pedro-w.tmlanguage')

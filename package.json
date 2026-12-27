@@ -1,7 +1,7 @@
 {
   "name": "tmlanguage",
   "displayName": "TextMate Languages",
-  "description": "Syntax highlighter and snippets for JSON/YAML derivitives of TextMate language definition",
+  "description": "Syntax highlighter and snippets for JSON/YAML derivatives of TextMate language definition",
   "version": "1.2.0",
   "publisher": "pedro-w",
   "license": "MIT",
@@ -141,7 +141,7 @@
     "compile": "tsc -p ./",
     "watch": "tsc -watch -p ./",
     "pretest": "tsc -p ./",
-    "test": "ts-standard && node ./out/test/runTest.js"
+    "test": "ts-standard && vscode-test"
   },
   "dependencies": {
     "jsonc-parser": "^3.0.0",
@@ -153,6 +153,7 @@
     "@types/node": "^24.19.5",
     "@types/plist": "^3.0.5",
     "@types/vscode": "^1.55.0",
+    "@vscode/test-cli": "^0.0.16",
     "@vscode/test-electron": "^4.0.0",
     "esbuild": "^0.28.1",
     "glob": "^15.0.0",
