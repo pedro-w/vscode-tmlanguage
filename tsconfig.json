@@ -2,13 +2,13 @@
 	"compilerOptions": {
 		"strict": true,
 		"strictNullChecks": true,
-		"esModuleInterop": true,
 		"module": "CommonJS",
 		"target": "ES2017",
 		"outDir": "out",
 		"noImplicitAny": false,
 		"sourceMap": true,
-        "rootDir": "."
+        "rootDir": ".",
+		"types": ["node"]
 	},
 	"exclude": [
 		"node_modules",

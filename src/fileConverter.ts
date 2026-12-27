@@ -1,8 +1,8 @@
 import * as vscode from 'vscode'
-import * as path from 'path'
+import * as path from 'node:path'
 import * as fs from 'fs'
 
-import * as plist from 'plist'
+import { build, parse } from 'plist'
 import * as YAML from 'yaml'
 
 import { SupportedLanguage } from './languages'
@@ -118,7 +118,7 @@ export class FileConverter {
     switch (sourceLanguage) {
       case 'xml':
       case 'tmlanguage':
-        return plist.parse(documentText)
+        return parse(documentText)
       case 'json':
       case 'json-tmlanguage':
         return JSON.parse(documentText)
@@ -134,7 +134,7 @@ export class FileConverter {
     switch (destinationLanguage) {
       case 'xml':
       case 'tmlanguage':
-        return plist.build(parsed)
+        return build(parsed)
       case 'json':
       case 'json-tmlanguage':
         return JSON.stringify(parsed, null, 2)
